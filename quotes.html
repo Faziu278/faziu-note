@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quotes - Faziu Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header>
+        <div class="container">
+            <h1 class="logo">Faziu Notes</h1>
+            <div class="header-right">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="karya.html">Karya</a></li>
+                        <li><a href="cerpen.html">Cerpen</a></li>
+                        <li><a href="quotes.html">Quotes</a></li>
+                        <li><a href="tentang.html">Tentang</a></li>
+                    </ul>
+                </nav>
+                <button class="btn-toggle" onclick="toggleMode()">👁️</button>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="main-content">
+        <div class="container">
+            <!-- SISI TERANG -->
+            <div class="sisi-terang">
+                <h2 class="page-title">Bait Teduh</h2>
+                <p class="page-subtitle">Kutipan sederhana yang menenangkan langkah kaki.</p>
+                <div class="quote-box">
+                    <p class="teks-quote">"Sajakmu bicara sabar seluas cakrawala, lahir dari luka sedalam samudra. Tapi bolehkah aku meminjamnya sebentar? Sebab rinduku tak sanggup dijeda."</p>
+                    <span class="penulis-quote">Faziu</span>
+                </div>
+            </div>
+
+            <!-- SISI GELAP -->
+            <div class="sisi-gelap">
+                <h2 class="page-title">Quotes Harian</h2>
+                <p class="page-subtitle">Satu potong kalimat jujur yang menuntut kebenaran sosial.</p>
+                <div class="quote-box">
+                    <p class="teks-quote">"Di tangan pemimpin yang buruk, hukum menjadi alat, kebenaran menjadi tawanan, dan rakyat menjadi korban."</p>
+                    <span class="penulis-quote">Faziu</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer><div class="container"><p>&copy; 2026 Faziu Notes.</p></div></footer>
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle('dark-mode');
+            localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+        }
+        if (localStorage.getItem('theme') === 'dark') { document.body.classList.add('dark-mode'); }
+    </script>
+</body>
+</html>

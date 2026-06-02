@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerpen - Faziu Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header>
+        <div class="container">
+            <h1 class="logo">Faziu Notes</h1>
+            <div class="header-right">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="karya.html">Karya</a></li>
+                        <li><a href="cerpen.html">Cerpen</a></li>
+                        <li><a href="quotes.html">Quotes</a></li>
+                        <li><a href="tentang.html">Tentang</a></li>
+                    </ul>
+                </nav>
+                <button class="btn-toggle" onclick="toggleMode()">👁️</button>
+            </div>
+        </div>
+    </header>
+    
+
+    <main class="main-content">
+        <div class="container">
+            <!-- SISI TERANG -->
+            <div class="sisi-terang">
+                <h2 class="page-title">Prosa Pendek</h2>
+                <p class="page-subtitle">Fragmen cerita romantis, ketenangan sore, dan memori hangat.</p>
+                <div class="grid-karya">
+                    <div class="kartu-karya">
+                        <span class="tag">Cerpen Romantis</span>
+                        <h4>Senandika Senja</h4>
+                        <p>Obrolan hangat dua anak manusia di bawah langit kota yang berangsur teduh.</p>
+                        <a href="#" class="btn-baca">Baca Prosa</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SISI GELAP -->
+            <div class="sisi-gelap">
+                <h2 class="page-title">Cerita Pendek</h2>
+                <p class="page-subtitle">Arsip fiksi singkat dan kritik tajam hasil observasi jalanan.</p>
+                <div class="grid-karya">
+                    <div class="kartu-karya">
+                        <span class="tag">Cerpen</span>
+                        <h4>Sketsa Kehidupan</h4>
+                        <p>Interaksi sederhana antar tokoh dari sudut pandang pengamat yang dingin melihat ketimpangan.</p>
+                        <a href="#" class="btn-baca">Baca Selengkapnya</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer><div class="container"><p>&copy; 2026 Faziu Notes.</p></div></footer>
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle('dark-mode');
+            localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+        }
+        if (localStorage.getItem('theme') === 'dark') { document.body.classList.add('dark-mode'); }
+    </script>
+</body>
+</html>

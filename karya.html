@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karya - Faziu Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header>
+        <div class="container">
+            <h1 class="logo">Faziu Notes</h1>
+            <div class="header-right">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="karya.html">Karya</a></li>
+                        <li><a href="cerpen.html">Cerpen</a></li>
+                        <li><a href="quotes.html">Quotes</a></li>
+                        <li><a href="tentang.html">Tentang</a></li>
+                    </ul>
+                </nav>
+                <button class="btn-toggle" onclick="toggleMode()">👁️</button>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="main-content">
+        <div class="container">
+            <!-- SISI TERANG -->
+            <div class="sisi-terang">
+                <h2 class="page-title">Koleksi Kisah</h2>
+                <p class="page-subtitle">Proyek novel panjang yang membawa kehangatan dan romansa.</p>
+                <div class="grid-karya">
+                    <div class="kartu-karya">
+                        <span class="tag">Novel</span>
+                        <h4>Judul Cerita Damai</h4>
+                        <p>Kisah tentang pencarian ketenangan jiwa dan hubungan antar manusia yang tulus.</p>
+                        <a href="#" class="btn-baca">Mulai Membaca</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SISI GELAP -->
+            <div class="sisi-gelap">
+                <h2 class="page-title">Koleksi Novel</h2>
+                <p class="page-subtitle">Daftar naskah panjang dan benturan ideologi keras.</p>
+                <div class="grid-karya">
+                    <div class="kartu-karya">
+                        <span class="tag">Novel</span>
+                        <h4>Lauren</h4>
+                        <p>Eksplorasi narasi panjang dan pendalaman karakter utama naskah.</p>
+                        <a href="#" class="btn-baca">Buka Naskah</a>
+                    </div>
+                    <div class="kartu-karya">
+                        <span class="tag">Novel</span>
+                        <h4>Seselisi</h4>
+                        <p>Fokus cerita pada benturan ideologi dan cara pandang hidup yang kontras.</p>
+                        <a href="#" class="btn-baca">Buka Naskah</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer><div class="container"><p>&copy; 2026 Faziu Notes.</p></div></footer>
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle('dark-mode');
+            localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+        }
+        if (localStorage.getItem('theme') === 'dark') { document.body.classList.add('dark-mode'); }
+    </script>
+</body>
+</html>
+

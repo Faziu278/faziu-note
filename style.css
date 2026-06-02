@@ -1,0 +1,249 @@
+/* Pengaturan Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-warna: #fdfbf7;
+    --teks-warna: #444444;
+    --aksen-warna: #8a7355;
+    --border-warna: #e6e1da;
+    --font-utama: 'Georgia', serif;
+}
+
+/* Ketiika Mode Gelap Aktif */
+body.dark-mode {
+    --bg-warna: #0b0b0b;
+    --teks-warna: #dddddd;
+    --aksen-warna: #ff3333;
+    --border-warna: #222222;
+    --font-utama: 'Courier New', Courier, monospace;
+}
+
+body {
+    font-family: var(--font-utama);
+    line-height: 1.7;
+    color: var(--teks-warna);
+    background-color: var(--bg-warna);
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Tombol Pengubah Mode (Toggle) */
+.btn-toggle {
+    background: var(--teks-warna);
+    color: var(--bg-warna);
+    border: none;
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Navigasi */
+header {
+    background-color: var(--bg-warna);
+    border-bottom: 2px solid var(--border-warna);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--teks-warna);
+}
+
+body.dark-mode .logo {
+    text-transform: uppercase;
+    letter-spacing: -1px;
+}
+
+/* Wadah Baru di Sebelah Kanan Logo */
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 25px; /* Jarak pisah antara deretan menu dengan tombol mata */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--teks-warna);
+    opacity: 0.7;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    opacity: 1;
+    color: var(--aksen-warna);
+}
+
+/* Desain Tombol Mata */
+.btn-toggle {
+    background: transparent; /* Menghilangkan kotak latar belakang */
+    color: var(--teks-warna);
+    border: none;
+    font-size: 1.3rem; /* Memperbesar ukuran simbol mata */
+    cursor: pointer;
+    padding: 5px;
+    transition: transform 0.2s ease;
+    line-height: 1;
+}
+
+.btn-toggle:hover {
+    transform: scale(1.15); /* Efek sedikit membesar saat disentuh */
+}
+
+
+/* Konten */
+.main-content {
+    padding: 80px 0;
+    min-height: 75vh;
+}
+
+.page-title {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+body.dark-mode .page-title {
+    text-transform: uppercase;
+    border-left: 4px solid var(--aksen-warna);
+    padding-left: 15px;
+}
+
+.page-subtitle {
+    font-size: 1.05rem;
+    color: var(--teks-warna);
+    opacity: 0.6;
+    margin-bottom: 50px;
+    font-style: italic;
+}
+
+/* Sistem Penyaringan Konten (Dua Sisi) */
+.sisi-terang { display: block; }
+.sisi-gelap { display: none; }
+
+body.dark-mode .sisi-terang { display: none; }
+body.dark-mode .sisi-gelap { display: block; }
+
+/* Grid & Kartu */
+.grid-karya {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.kartu-karya {
+    background: transparent;
+    padding: 30px;
+    border: 1px solid var(--border-warna);
+}
+
+body.dark-mode .kartu-karya {
+    background: #121212;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--aksen-warna);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.kartu-karya h4 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+}
+
+.btn-baca {
+    display: inline-block;
+    text-decoration: none;
+    color: var(--teks-warna);
+    font-weight: 700;
+    font-size: 0.85rem;
+    border-bottom: 2px solid var(--aksen-warna);
+    padding-bottom: 4px;
+}
+
+/* Quotes */
+.quote-box {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 40px;
+    border-left: 4px solid var(--aksen-warna);
+    border-top: 1px solid var(--border-warna);
+    border-right: 1px solid var(--border-warna);
+    border-bottom: 1px solid var(--border-warna);
+}
+
+.teks-quote {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+}
+
+.penulis-quote {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--aksen-warna);
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid var(--border-warna);
+    padding: 30px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    opacity: 0.5;
+}
+
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    .header-right {
+        width: 100%;
+        justify-content: space-between; /* Menu di kiri, tombol mata di kanan layar HP */
+    }
+    nav ul {
+        flex-wrap: wrap;
+    }
+    nav ul li {
+        margin-left: 0;
+        margin-right: 15px;
+    }
+}

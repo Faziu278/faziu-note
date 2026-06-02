@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faziu Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+        <header>
+        <div class="container">
+            <h1 class="logo">Faziu Notes</h1>
+            <div class="header-right">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="karya.html">Karya</a></li>
+                        <li><a href="cerpen.html">Cerpen</a></li>
+                        <li><a href="quotes.html">Quotes</a></li>
+                        <li><a href="tentang.html">Tentang</a></li>
+                    </ul>
+                </nav>
+                <button class="btn-toggle" onclick="toggleMode()">👁️</button>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="main-content">
+        <div class="container">
+            <!-- ISI KONTEN TERANG (DAMAI) -->
+            <div class="sisi-terang">
+                <h2 class="page-title">Selamat Datang di Ruang Tenang</h2>
+                <p class="page-subtitle">Tempat bernaung dari bisingnya dunia. Nikmati bait-bait cerita yang damai.</p>
+                <p>Di sini, kata-kata dirajut untuk menghadirkan ketenangan, romansa tipis, dan sudut pandang hidup yang hangat.</p>
+            </div>
+
+            <!-- ISI KONTEN GELAP (KRITIK) -->
+            <div class="sisi-gelap">
+                <h2 class="page-title">Selamat Datang di Faziu Notes</h2>
+                <p class="page-subtitle">Ruang arsip mentah. Catatan cerita teks terpisah dari realitas yang dikubur publik.</p>
+                <p>Silakan jelajahi menu untuk membaca naskah perlawanan ideologi atau rekaman kontradiksi sosial yang terjadi di jalanan.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer><div class="container"><p>&copy; 2026 Faziu Notes.</p></div></footer>
+
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle('dark-mode');
+            localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+        }
+        if (localStorage.getItem('theme') === 'dark') { document.body.classList.add('dark-mode'); }
+    </script>
+</body>
+</html>

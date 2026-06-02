@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang - Faziu Notes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header>
+        <div class="container">
+            <h1 class="logo">Faziu Notes</h1>
+            <div class="header-right">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="karya.html">Karya</a></li>
+                        <li><a href="cerpen.html">Cerpen</a></li>
+                        <li><a href="quotes.html">Quotes</a></li>
+                        <li><a href="tentang.html">Tentang</a></li>
+                    </ul>
+                </nav>
+                <button class="btn-toggle" onclick="toggleMode()">👁️</button>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="main-content">
+        <div class="container">
+            <!-- SISI TERANG -->
+            <div class="sisi-terang">
+                <h2 class="page-title">Di Balik Jendela</h2>
+                <p class="page-subtitle">Sisi tenang dari proses kreatif merangkai cerita asli.</p>
+                <div style="max-width: 700px;">
+                    <p style="margin-bottom: 20px;">Selamat datang. Ruang ini dirancang sebagai jurnal kreatif untuk membagikan tulisan-tulisan fiksi romantis dan refleksi hidup yang damai.</p>
+                    <p>Fokus utama di sini adalah merayakan keindahan bahasa, kehangatan hubungan antar manusia, serta menghadirkan bacaan yang bisa menjadi teman santai di kala senggang.</p>
+                </div>
+            </div>
+
+            <!-- SISI GELAP -->
+            <div class="sisi-gelap">
+                <h2 class="page-title">Manifesto & Rekam Jejak</h2>
+                <p class="page-subtitle">Alasan di balik baris narasi dan pencarian kebenaran yang tersisa.</p>
+                <div style="max-width: 700px;">
+                    <p style="margin-bottom: 20px;">Faziu Notes bukan ruang pameran estetika, melainkan sebuah ruang arsip. Diinisiasi oleh Faziu sebagai medium untuk mencatat hasil observasi, benturan ideologi, dan realitas sosial yang sering kali dikubur demi kenyamanan publik.</p>
+                    <p>Setiap naskah panjang, fragmen cerita pendek, hingga baris kutipan yang ada di sini ditulis dengan satu tujuan mendasar: memotret kenyataan tanpa sensor.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer><div class="container"><p>&copy; 2026 Faziu Notes.</p></div></footer>
+    <script>
+        function toggleMode() {
+            document.body.classList.toggle('dark-mode');
+            localStorage.setItem('theme', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+        }
+        if (localStorage.getItem('theme') === 'dark') { document.body.classList.add('dark-mode'); }
+    </script>
+</body>
+</html>
